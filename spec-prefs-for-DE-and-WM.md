@@ -18,6 +18,8 @@ autohide i3bar, spawn with mod_
 
 desktop bg is only visible during boot anyway so just hide it during run 
 
+master Luke's i3resize in u i o p
+
 # i3 keybindings
 
 mod_ +:
