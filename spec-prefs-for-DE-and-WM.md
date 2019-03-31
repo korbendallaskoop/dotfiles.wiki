@@ -22,34 +22,17 @@ desktop bg is only visible during boot anyway so just hide it during run
 
 mod_ +:
 
-launcher `d`
+launcher `d` (or Alt_Gr `d` to avoid left thumb twist)
+
 new terminal `enter`
+
 close Window `q`
-
-new child window ("split container" = container that consist of one or more windows.') horizontally `h` to the right or vertically `v` below.
-Toggle h/v with `e`
-
-switch orientation (portrait and landscape) of windows within workspace or container tree `e`   
-
-switch _stacking_ orientation horizontal `s` or _tabbed_ vertical `w` within workspace or container tree
 
 `f` for full-screen
 
-browse trough open windows with arrow left or `j`, arrow right or `l`, arrow/up down `i` or `k`
+`j` left, `k` up, `i` down, `l` right 
 
-workspaces on `1-2...`,
-
-move windows within workspaces `shift j/i/k/l` or arrows
-
-move windows btw workspaces `shift n` where n is the designated workspace
-
-exit i3 `shift e`
-
-restart i3 inplace (after editing config) `shift r`
-
-reload i3 config file `shift c`
-
-|   |   |     
+spawn i3bar `b` 
 
 # wishlist
 
