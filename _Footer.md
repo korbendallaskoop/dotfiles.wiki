@@ -1,3 +1,1 @@
-
-
-| Fhloston was a Paradise | BIG badaboom 
+··· Fhloston was a Paradise · BIG badaboom  
