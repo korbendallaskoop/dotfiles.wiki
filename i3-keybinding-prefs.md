@@ -1,6 +1,6 @@
 from [427433341](https://github.com/korbendallaskoop/dotfiles/issues/3#issue-427433341)
 
-* disable Caps_Lock and remap Control_R to it
+* disable Caps_Lock and remap BackSpace to it
 * make Num_Lock useful
 * disable insert and shift insert (paste)
 * add Alt_Gr as modifier
