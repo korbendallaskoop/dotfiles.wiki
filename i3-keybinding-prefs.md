@@ -1,6 +1,4 @@
-from 
-
-[427433341](https://github.com/korbendallaskoop/dotfiles/issues/3#issue-427433341)
+from [427433341](https://github.com/korbendallaskoop/dotfiles/issues/3#issue-427433341)
 
 * disable Caps_Lock and remap Control_R to it
 * make Num_Lock useful
