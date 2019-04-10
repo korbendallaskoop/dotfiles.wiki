@@ -1,10 +1,11 @@
 from [427433341](https://github.com/korbendallaskoop/dotfiles/issues/3#issue-427433341)
 
 * disable Caps_Lock and remap BackSpace to it
+* remap Delete to BackSpace
+
 * disable insert and shift insert (paste)
 * swap F11 and F12
-* Win_L and Alt_L to avoid left thumb twist
-*
+* swap Win_L and Alt_L to avoid left thumb twist
 *
 *
 
